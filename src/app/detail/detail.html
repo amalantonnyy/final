@@ -1,4 +1,4 @@
-<div class="container mt-5">
+<div *ngIf="item" class="container mt-5">
   <div class="card p-3">
     <div class="row align-items-center">
 
@@ -10,22 +10,16 @@
         <h3>{{item.title}}</h3>
 
         <div class="rating">
-         
-          <h4> Rating : {{item.rating.rate}}</h4>
-        
+          <h4> Rating : {{item.rating?.rate}}</h4>
+        </div>
 
-        <p> 
-        {{item.description}}
-        </p>
+        <p>{{item.description}}</p>
 
         <h4 class="text-success">${{item.price}}</h4>
 
         <button class="btn btn-outline-secondary mt-2">Buy Now</button>
-           
-
       </div>
 
     </div>
   </div>
-</div>
 </div>

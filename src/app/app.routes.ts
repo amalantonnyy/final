@@ -7,7 +7,7 @@ import { Detail } from './detail/detail';
 
 export const routes: Routes = [
       {path:'' ,component:Home},
-    {path:'product',component:product},
+    {path:'product',component:product, pathMatch: 'full'},
     {path:'product/:id',component:Detail},
 
    {path:'contact',component:Contact}

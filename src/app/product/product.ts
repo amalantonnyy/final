@@ -1,10 +1,12 @@
 import { ChangeDetectorRef, Component } from '@angular/core';
+import { CommonModule } from '@angular/common';
 import { ApiService } from '../api-service';
 import { Card } from '../card/card';
 
 @Component({
   selector: 'app-product',
-  imports: [Card],
+  standalone: true,
+  imports: [CommonModule, Card],
   templateUrl: './product.html',
   styleUrl: './product.css',
 })

@@ -12,7 +12,7 @@ body {
 }
 
 header {
-  background: #858d38;
+  background: #e50914;
 }
 
 .container{
@@ -46,7 +46,7 @@ nav li {
 }
 
 nav a {
-  color: #111010;
+  color: #ffffff;
   text-align: right;
   text-decoration: none;
   text-transform: uppercase;
@@ -54,7 +54,7 @@ nav a {
 }
 
 nav a:hover {
-  color: #000;
+  color: #ffd1d1;
 }
 
 nav a::before {
